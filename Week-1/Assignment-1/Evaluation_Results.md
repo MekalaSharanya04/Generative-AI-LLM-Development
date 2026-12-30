@@ -19,16 +19,16 @@ Test the basic and improved prompts using an AI language model. Record your actu
 
 | Example | Correctness (Basic / Improved) | Instruction Following (Basic / Improved) |
 |---|---|---|
-| Summarization | [Enter results] | [Enter results] |
-| Information Extraction | [Enter results] | [Enter results] |
-| Classification | [Enter results] | [Enter results] |
-| Question Answering | [Enter results] | [Enter results] |
-| Email Writing | [Enter results] | [Enter results] |
-| Translation | [Enter results] | [Enter results] |
-| Explanation | [Enter results] | [Enter results] |
-| List Generation | [Enter results] | [Enter results] |
-| Code Generation | [Enter results] | [Enter results] |
-| Comparison | [Enter results] | [Enter results] |
+| Summarization | 2/2 | 1/2 |
+| Information Extraction | 2/2 | 2/2 |
+| Classification | 2/2 | 2/2 |
+| Question Answering | 2/2 | 2/2 |
+| Email Writing | 2/2 | 2/2 |
+| Translation | 1/2 | 2/2 |
+| Explanation | 2/2 | 2/2 |
+| List Generation | 2/2 | 2/2 |
+| Code Generation | 1/1 | 1/2 |
+| Comparison | 2/2 | 2/2 |
 
 ## 4. Common Errors Observed to Check
 
